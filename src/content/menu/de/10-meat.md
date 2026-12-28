@@ -11,7 +11,7 @@ dishes:
   - name: Grill-Lamm
     key: grilled-lamb
     description: gegrilltes Lamm am Spieß, in Basilikum und Paprika mariniert, mit Kartoffeln in Salzkruste und Parpika-Knoblauen-Koriander Sauce
-    price: 26.5
+    price: 26
   - name: Jerusalem Grill
     key: jerusalem-grill
     description: traditionell israelischer Grillteller mit Hähnchen, Rinderhackspieß, Falafel, Grillgemüse, Baba Ghanoush, sauren Gurken, Harissa und Hummus
