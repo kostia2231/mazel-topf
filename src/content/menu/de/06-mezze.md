@@ -4,12 +4,12 @@ order: 6
 dishes:
   - name: Ziegenkäse-Salat
     description: Mit gemischtem Salat, Pinienkernen, frische Kaki und Balsamico Honig Dressing
-    price: 9
+    price: 10
     tags:
       - vegetarian
   - name: Black Cauliflower
     description: Gerösteter Blumenkohl mit Trüffel-Sesam-Sauce
-    price: 12.5
+    price: 13
     tags:
       - vegetarian
   - name: Baba Ghanoush
@@ -19,12 +19,12 @@ dishes:
       - vegetarian
   - name: Hummus
     description: Hausgemachter Hummus mit Tahina Sauce, Harissa und Pita
-    price: 8.5
+    price: 9
     tags:
       - vegetarian
   - name: Käse-Dill Rolle
     description: Knusprige Filoteigrolle mit körnigem Frischkäse, Dill und Frühlingszwiebeln gefüllt
-    price: 9
+    price: 9.5
     tags:
       - vegetarian
   - name: Pastrami Latkes
@@ -37,11 +37,11 @@ dishes:
       - vegetarian
   - name: Parmesan Shrimps
     description: In Parmesan und Panko knusprig panierte black tiger shrimps mit AnanasChilli-Sauce
-    price: 14.5
+    price: 15
   - name: Tel Aviv Mezze Mix
     description: gemischte Vorspeisenplatte mit unserer Top Auswahl
-    price: 25
+    price: 27
   - name: Masel Topf Mezze Mix
     description: Fast alle unsere Vorspeisen auf einer Platte, bestellbar ab 4 Personen
-    priceText: p.p. 16,0 €
+    priceText: p.p. 17,5 €
 ---
