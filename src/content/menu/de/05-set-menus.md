@@ -5,7 +5,7 @@ group: set-menus
 menus:
   - label: Menü 1
     name: Glücklich und Gesund
-    priceText: 32 €
+    priceText: 35 €
     courses:
       - title: 1. Gang - Ziegenkäse Salat
         description: mit gemischtem Salat, Pinienkernen, frische Kaki und Balsamico Honig Dressing
@@ -15,7 +15,7 @@ menus:
         description: Hafermilch-Rosenwasser-Pudding mit Minze und Erdbeerpüree
   - label: Menü 2
     name: Orient Express
-    priceText: 36 €
+    priceText: 42 €
     courses:
       - title: 1. Gang - Pastrami Latkes
         description: Pastrami-Style gebeizter Lachs auf Kartoffelrösti und Dill Creme Fraiche
@@ -25,7 +25,7 @@ menus:
         description: Mürbeteigkuchen aus dunkler Schokolade mit gesalzenem Karamel Überzug
   - label: Menü 3
     name: Reise nach Jerusalem
-    priceText: 41 €
+    priceText: 45 €
     courses:
       - title: 1. Gang - Tel Aviv Mezze Mix
         description: gemischte Vorspeisenplatte mit unserer Top Auswahl
