@@ -7,15 +7,15 @@ dishes:
   - name: Dr. Shawarma
     key: dr-shawarma
     description: Gegrilltes Hähnchen, gegrillte Aubergine, Hummus, Israelischr Salat, Harissa, Tahina und Mango Sauce
-    price: 9.0
+    price: 9
   - name: Boss Falafel
     description: Falafel, gegrillte Aubergine, Hummus, Israelischr Salat, Harissa, Tahina und Mango Sauce
-    price: 8.0
+    price: 8.5
     tags:
       - vegetarian
   - name: Sabich
     description: Gebratene Aubergine, Hummus, Tahina, gekochtes Ei, Tomaten, Gurken und Amba-Sauce
-    price: 8.0
+    price: 8.5
     tags:
       - vegetarian
 ---
