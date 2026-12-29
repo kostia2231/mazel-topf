@@ -15,6 +15,9 @@ export const restaurant = {
 export const orderOnlineUrl =
   'https://wolt.com/de/deu/berlin/restaurant/ma-sel-topf';
 
+export const giftCardUrl =
+  'https://www.bon-bon.de/gutschein/masel-topf/';
+
 export const openTableRestaurantId = '113289';
 
 export const openTableLocale = (language: Language) =>

@@ -1,5 +1,5 @@
 import type { RouteKey, Language } from "./config";
-import { orderOnlineUrl, reservationUrl } from "../data/restaurant";
+import { giftCardUrl, orderOnlineUrl, reservationUrl } from "../data/restaurant";
 
 export type NavItem =
     | { route: RouteKey; label: string }
@@ -146,6 +146,7 @@ export const ui: Record<Language, UiText> = {
             { route: "catering", label: "Catering" },
         ],
         secondaryNavigation: [
+            { url: giftCardUrl, label: "Gutschein" },
             { route: "about", label: "Über Uns" },
             { route: "contact", label: "Kontakt" },
         ],
@@ -154,11 +155,13 @@ export const ui: Record<Language, UiText> = {
             { route: "catering", label: "Catering" },
             { route: "about", label: "Über Uns" },
             { route: "contact", label: "Kontakt" },
+            { url: giftCardUrl, label: "Gutschein" },
         ],
         drawerOrderOnline: { url: orderOnlineUrl, label: "Bestellen" },
         footerLinks: [
             { url: reservationUrl("de"), label: "Tisch reservieren" },
-            { url: orderOnlineUrl, label: "Bestellen" },
+            { url: orderOnlineUrl, label: "Wolt Bestellen" },
+            { url: giftCardUrl, label: "Gutschein" },
             { route: "catering", label: "Catering" },
             { route: "contact", label: "Kontakt" },
         ],
@@ -330,6 +333,7 @@ export const ui: Record<Language, UiText> = {
             { route: "catering", label: "Catering" },
         ],
         secondaryNavigation: [
+            { url: giftCardUrl, label: "Gift card" },
             { route: "about", label: "About Us" },
             { route: "contact", label: "Contact" },
         ],
@@ -338,11 +342,13 @@ export const ui: Record<Language, UiText> = {
             { route: "catering", label: "Catering" },
             { route: "about", label: "About Us" },
             { route: "contact", label: "Contact" },
+            { url: giftCardUrl, label: "Gift card" },
         ],
         drawerOrderOnline: { url: orderOnlineUrl, label: "Order online" },
         footerLinks: [
             { url: reservationUrl("en"), label: "Book a table" },
-            { url: orderOnlineUrl, label: "Order online" },
+            { url: orderOnlineUrl, label: "Order on Wolt" },
+            { url: giftCardUrl, label: "Gift card" },
             { route: "catering", label: "Catering" },
             { route: "contact", label: "Contact" },
         ],
