@@ -93,7 +93,7 @@ const wordmarkMask = `mask-image:url(${logo.src});-webkit-mask-image:url(${logo.
                 aria-label={t.header.mainNavigation}
                 class="hidden items-stretch lg:flex"
             >
-                <ul class="flex items-center gap-6 px-6 text-[0.8125rem] xl:gap-5 xl:px-5 min-[87.5rem]:gap-6 min-[87.5rem]:px-6 2xl:gap-8 2xl:px-8">
+                <ul class="flex items-center gap-6 px-6 lg:max-xl:gap-3 lg:max-xl:px-3 text-[0.8125rem] lg:max-[72rem]:text-[0.6875rem] min-[72rem]:max-xl:text-xs xl:gap-5 xl:px-5 min-[87.5rem]:gap-6 min-[87.5rem]:px-6 2xl:gap-8 2xl:px-8">
                     {t.navigation.map((item) =>
                         isExternal(item) ? (
                             <li>
@@ -101,7 +101,7 @@ const wordmarkMask = `mask-image:url(${logo.src});-webkit-mask-image:url(${logo.
                                     href={item.url}
                                     target="_blank"
                                     rel="noopener"
-                                    class="caps group relative flex items-center gap-2 py-2 text-[0.8125rem] text-navy-900 transition-colors before:absolute before:-top-4 before:left-1/2 before:h-4 before:w-0.5 before:origin-top before:scale-y-0 before:bg-brick-500 before:transition-transform before:duration-300 before:ease-out hover:text-brick-500 hover:before:scale-y-100 motion-reduce:before:transition-none"
+                                    class="caps group relative flex whitespace-nowrap items-center gap-2 py-2 text-[0.8125rem] lg:max-[72rem]:text-[0.6875rem] min-[72rem]:max-xl:text-xs text-navy-900 transition-colors before:absolute before:-top-4 before:left-1/2 before:h-4 before:w-0.5 before:origin-top before:scale-y-0 before:bg-brick-500 before:transition-transform before:duration-300 before:ease-out hover:text-brick-500 hover:before:scale-y-100 motion-reduce:before:transition-none"
                                 >
                                     {item.url === orderOnlineUrl && (
                                         <Wolt class="h-3 w-auto text-wolt transition-colors group-hover:text-brick-500" />
@@ -117,7 +117,7 @@ const wordmarkMask = `mask-image:url(${logo.src});-webkit-mask-image:url(${logo.
                                         item.route === page ? "page" : undefined
                                     }
                                     class:list={[
-                                        "caps relative py-2 text-[0.8125rem] transition-colors hover:text-brick-500 before:absolute before:-top-4 before:left-1/2 before:h-4 before:w-0.5 before:origin-top before:bg-brick-500 before:transition-transform before:duration-300 before:ease-out motion-reduce:before:transition-none",
+                                        "caps relative whitespace-nowrap py-2 text-[0.8125rem] lg:max-[72rem]:text-[0.6875rem] min-[72rem]:max-xl:text-xs transition-colors hover:text-brick-500 before:absolute before:-top-4 before:left-1/2 before:h-4 before:w-0.5 before:origin-top before:bg-brick-500 before:transition-transform before:duration-300 before:ease-out motion-reduce:before:transition-none",
                                         item.route === page
                                             ? "text-brick-500 before:scale-y-100"
                                             : "text-navy-900 before:scale-y-0 hover:before:scale-y-100",
@@ -134,7 +134,7 @@ const wordmarkMask = `mask-image:url(${logo.src});-webkit-mask-image:url(${logo.
 
         <a
             href={path("home", language)}
-            class="flex items-center bg-brick-500 px-5"
+            class="flex items-center bg-brick-500 px-5 lg:max-[72rem]:px-3"
             title={t.header.toHome}
         >
             <Image
@@ -144,7 +144,7 @@ const wordmarkMask = `mask-image:url(${logo.src});-webkit-mask-image:url(${logo.
                 height={76}
                 loading="eager"
                 fetchpriority="high"
-                class="h-auto w-24 lg:w-27 2xl:w-30"
+                class="h-auto w-24 min-[72rem]:w-27 2xl:w-30"
             />
         </a>
 
@@ -153,9 +153,9 @@ const wordmarkMask = `mask-image:url(${logo.src});-webkit-mask-image:url(${logo.
                 aria-label={t.header.extras}
                 class="hidden items-stretch lg:flex"
             >
-                <ul class="flex items-center gap-6 px-6 text-[0.8125rem] xl:gap-5 xl:px-5 min-[87.5rem]:gap-6 min-[87.5rem]:px-6 2xl:gap-8 2xl:px-8">
+                <ul class="flex items-center gap-6 px-6 lg:max-xl:gap-3 lg:max-xl:px-3 text-[0.8125rem] lg:max-[72rem]:text-[0.6875rem] min-[72rem]:max-xl:text-xs xl:gap-5 xl:px-5 min-[87.5rem]:gap-6 min-[87.5rem]:px-6 2xl:gap-8 2xl:px-8">
                     {t.secondaryNavigation.map((item) => (
-                        <li class:list={[isExternal(item) && "hidden xl:block"]}>
+                        <li>
                             <a
                                 href={isExternal(item) ? item.url : path(item.route, language)}
                                 target={isExternal(item) ? "_blank" : undefined}
@@ -164,7 +164,7 @@ const wordmarkMask = `mask-image:url(${logo.src});-webkit-mask-image:url(${logo.
                                     !isExternal(item) && item.route === page ? "page" : undefined
                                 }
                                 class:list={[
-                                    "caps relative py-2 xl:whitespace-nowrap text-[0.8125rem] transition-colors hover:text-brick-500 before:absolute before:-top-4 before:left-1/2 before:h-4 before:w-0.5 before:origin-top before:bg-brick-500 before:transition-transform before:duration-300 before:ease-out motion-reduce:before:transition-none",
+                                    "caps relative py-2 whitespace-nowrap text-[0.8125rem] lg:max-[72rem]:text-[0.6875rem] min-[72rem]:max-xl:text-xs transition-colors hover:text-brick-500 before:absolute before:-top-4 before:left-1/2 before:h-4 before:w-0.5 before:origin-top before:bg-brick-500 before:transition-transform before:duration-300 before:ease-out motion-reduce:before:transition-none",
                                     !isExternal(item) && item.route === page
                                         ? "text-brick-500 before:scale-y-100"
                                         : "text-navy-900 before:scale-y-0 hover:before:scale-y-100",
@@ -176,7 +176,7 @@ const wordmarkMask = `mask-image:url(${logo.src});-webkit-mask-image:url(${logo.
                     ))}
                 </ul>
             </nav>
-            <div class="ml-auto flex shrink-0 items-center pr-6">
+            <div class="ml-auto flex shrink-0 items-center pr-6 lg:max-xl:pr-4">
                 <a
                     href={reservationUrl(language)}
                     target="_blank"
@@ -191,7 +191,7 @@ const wordmarkMask = `mask-image:url(${logo.src});-webkit-mask-image:url(${logo.
                     target="_blank"
                     rel="noopener"
                     variant="none"
-                    class="hidden bg-brick-500 px-5! text-[0.8125rem]! xl:max-[87.5rem]:px-4! py-4! text-white transition-colors hover:bg-brick-600 sm:inline-block"
+                    class="hidden bg-brick-500 px-5! text-[0.8125rem]! whitespace-nowrap lg:max-[72rem]:text-[0.6875rem]! min-[72rem]:max-xl:text-xs! lg:max-xl:px-3! xl:max-[87.5rem]:px-4! py-4! text-white transition-colors hover:bg-brick-600 sm:inline-block"
                 >
                     {t.header.reservation}
                 </Button>
